@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelflow"
+version = "0.1.0"
+description = "Prompt classification and model routing for LLM API pipelines."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+sklearn = [
+    "numpy",
+    "scikit-learn",
+]
+
+[project.scripts]
+modelflow = "modelflow.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["modelflow*"]
